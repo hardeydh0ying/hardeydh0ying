@@ -1,7 +1,11 @@
-### Systems Engineering & Hardware Tooling
-I build low-level infrastructure automation, reproducible OS deployment workflows, and hardware diagnostic utilities focused on reliability and hardware longevity.
+### Infrastructure Automation & Embedded Hardware Diagnostics
 
-#### Core Focus Areas
-- **Automated OS Deployment:** Custom `autounattend.xml` architectures and zero-touch provisioning scripts.
-- **Endpoint & Network Security:** Kiosk lockdown policies, registry hardening, and proxy whitelisting configurations.
-- **Hardware Diagnostics & Repair:** Component-level power rail analysis, firmware recovery workflows, and USB-C PD hardware modifications.
+Systems administrator and hardware diagnostic engineer building open-source provisioning toolkits, deterministic endpoint lockdown frameworks, and board-level power-rail analysis utilities.
+
+#### Active Open-Source Tooling
+- **[windows-zero-touch-deployment](https://github.com/hardeydh0ying/windows-zero-touch-deployment)** — Python XML schema validator, automated `autounattend.xml` generator, and Windows 11 post-provisioning hardening suite.
+- **[edge-kiosk-network-lockdown](https://github.com/hardeydh0ying/edge-kiosk-network-lockdown)** — Registry policy compiler and Chromium kiosk lockdown wrapper for zero-trust examination and enterprise endpoints.
+- **[board-level-repair-notes](https://github.com/hardeydh0ying/board-level-repair-notes)** — CLI impedance/diode-drop diagnostic analyzer and open-source USB-C PD / buck-boost charging circuit repair documentation.
+
+#### Core Stack
+`Python` • `PowerShell` • `Windows Internals` • `Group Policy / Registry` • `GitHub Actions CI` • `USB-C PD / Embedded Diagnostics`
